@@ -1,0 +1,22 @@
+
+name: iOS Widget Build (Smoke)
+
+on:
+  pull_request:
+  push:
+    branches: [ dev ]
+
+jobs:
+  ios-build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+      - run: flutter pub get
+      # This is a smoke build to ensure Xcode/Swift compiles after we add targets.
+      - name: Show Xcode version
+        run: xcodebuild -version
+      - name: List iOS dir
+        run: ls -la ios || true

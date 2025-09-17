@@ -1,0 +1,4 @@
+
+name: habit_quitter_workspace
+packages:
+  - packages/**

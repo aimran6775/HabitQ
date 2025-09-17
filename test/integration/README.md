@@ -1,0 +1,1 @@
+Widget bridge integration tests.

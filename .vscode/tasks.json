@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Bootstrap",
+      "type": "shell",
+      "command": "./scripts/bootstrap.sh",
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "Build (Smoke) \u2013 iOS & Android",
+      "type": "shell",
+      "command": "./scripts/build_all.sh",
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "Generate Icons",
+      "type": "shell",
+      "command": "dart run scripts/gen_icons.dart",
+      "problemMatcher": []
+    },
+    {
+      "label": "Generate l10n",
+      "type": "shell",
+      "command": "./scripts/gen_l10n.sh",
+      "problemMatcher": []
+    }
+  ]
+}

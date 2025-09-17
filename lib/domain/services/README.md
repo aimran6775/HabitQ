@@ -1,0 +1,1 @@
+Interfaces (StreakCalculator, ReminderPolicy).

@@ -1,0 +1,8 @@
+
+# Require review on critical paths
+* @your-handle
+
+/lib/data/ @your-handle
+/lib/services/widget_sync/ @your-handle
+/ios/HabitWidgetsExtension/ @your-handle
+/android/ @your-handle
